@@ -9,6 +9,10 @@
 */
 
 // Start coding here
+function organizeSeat (guestList,startSeatNo,numberOfGuest) {
+  const remove = guestList.splice(startSeatNo,numberOfGuest)
+  return guestList;
+}
 
 const guestList = [
   "John",
